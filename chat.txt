@@ -1,0 +1,420 @@
+See read and understand this resume of mine. I would like to make some changes in it
+I've read and understood your two-page resume. It currently presents you as an aspiring Software Engineer and AI enthusiast, with an emphasis on programming fundamentals, logical reasoning, and AI-related work.
+
+Here is the structure I identified:
+
+Header: Name, location, phone, email and GitHub.
+
+Career Objective: Currently tailored towards a data annotation and image-tagging opportunity at Scaler AI Labs.
+
+Education: B.Tech in Computer Science (2025–2029), Class XII and Class X.
+
+Technical Skills: Python, Java, JavaScript, HTML, CSS, Git and problem-solving.
+
+Projects: Spotify Clone, Weather Forecast Application, Interactive Quiz and Random Password Generator.
+
+Achievements: Maths Olympiad, NSET, Science Competition and District-level Kabaddi.
+
+Interests: AI/ML, mathematical puzzles, chess and web development.
+
+I also noticed a few areas that may need updating, particularly the career objective, technical skills, project descriptions and education status.
+
+Let's update it step by step. Tell me the first change you'd like to make, and I'll keep the rest of the resume consistent with it. 😊
+
+For about the header name, location phone, email GitHub should be same. This resume was made for an objective for applying in the scalar AI labs. But now I'm not applying in Scalar AI Labs. But I'm applying in many other jobs, internships offers, different different roles, software engineering, frontend engineering, backend engineering, and many others. AI automation engineering or FDE and many others like in every field where AI could contribute or the field where I can make money using some latest technology things. So this is my new objective. So change the previous objective. In education of the bachelor's degree, I have already added that I am doing Bits Pilani degree. But along with BITS Pilani degree, I am also doing Scaler School of Technology residential program degree too of BSc in Computer Science. So add this also like I'm doing parallel degree, two degrees. Scaler School of Technology is the offline degree and the BITS Pilani is the online degree. Don't write it like the way I have said. Write it in like a professional way. Not all things to be mentioned. Just the things which are necessary to be known to the HR or the one who is hiring.
+In the achievements section, should I write about the achievements or not? And we should remove the NCERT exam score as it's not necessary. And also about the district level kabaddi player as it might be not necessary for a technical job. And should I also include first rank in school science competition? And in the interest section, should I include interests or not? Should I remove them?
+…
+I recommend changing your resume from an employer-specific resume into a general Software Engineering & AI-focused resume.
+
+Your goal should be to position yourself as a Computer Science student who can work across software development, web engineering, backend systems, AI applications, and automation—not someone limited to data annotation.
+
+Let's make the changes carefully.
+
+1. Header — Keep unchanged
+We'll retain all five details exactly as they are:
+
+Name: Priyanshu Ranjan Kumar
+
+Location: India
+
+Phone number
+
+Email address
+
+GitHub profile
+
+No changes here.
+
+2. Career Objective — Replace with a Professional Summary
+I recommend changing the heading from Career Objective to Professional Summary.
+
+Rather than listing every possible job title, we should communicate your broader technical direction.
+
+Here is my recommended version:
+
+Professional Summary
+Computer Science undergraduate pursuing a Bachelor of Science in Computer Science from BITS Pilani alongside a residential undergraduate programme in Computer Science & AI at Scaler School of Technology. Interested in software engineering and AI-driven product development, with a focus on building practical applications, backend systems, and intelligent automation solutions. Strong foundation in programming, logical problem-solving, and hands-on software development.
+
+Why this works:
+
+It covers several career directions without making you appear unfocused:
+
+Software Engineering
+
+Frontend and Backend Engineering
+
+AI Engineering
+
+AI Automation
+
+AI-powered Product Development
+
+Forward Deployed Engineering (FDE)
+
+I would avoid explicitly mentioning that you want to work in every field or use the latest technologies to make money. Employers are more interested in what you can build and contribute.
+
+One more recommendation: maintain a master resume and make small adjustments to the summary, skills, and project ordering for different job applications.
+
+3. Education — Important correction
+There is one important detail we need to get right.
+
+Your current resume mentions:
+
+Bachelor of Technology in Computer Science, BITS Pilani.
+
+However, BITS Pilani's online programme is officially a Bachelor of Science (B.Sc.) in Computer Science, not a B.Tech. 
+
+BITS Pilani
+
+Also, Scaler School of Technology's residential programme is not itself a degree-awarding programme. SST provides a certificate, while students can independently pursue a parallel degree from BITS Pilani or IIT Madras. 
+
+Scaler School of Technology
++1
+
+Therefore, I recommend presenting your education like this:
+
+Education
+
+BITS Pilani, Pilani, India
+Bachelor of Science (B.Sc.) in Computer Science — Online
+2025–Present
+
+Scaler School of Technology, Bengaluru, India
+Four-Year Residential Undergraduate Programme in Computer Science & AI (Certificate Programme)
+2025–Present
+
+This makes both academic commitments visible while correctly distinguishing the BITS degree from the SST programme. 
+
+BITS Pilani
++2
+
+4. Achievements — What should stay?
+My recommendation is to remove the weaker or less relevant entries and retain academic achievements that demonstrate analytical ability.
+
+Existing achievement
+
+Recommendation
+
+NSET: 91 percentile, 60 marks
+
+Remove
+
+District-level Maths Olympiad qualification
+
+Keep
+
+First Rank in School Science Competition
+
+Keep
+
+District-level Kabaddi player
+
+Remove
+
+Why keep the Science Competition achievement?
+
+Because you are applying for early-career technical opportunities, it is useful to demonstrate academic performance and an interest in science. Your first rank is worth mentioning, although newer technical achievements should eventually take priority.
+
+Your revised section would look like this:
+
+Achievements
+Qualified for the District-Level Mathematics Olympiad.
+
+Secured First Rank in the School Science Competition.
+
+Later, we can replace older school achievements with stronger technical achievements such as hackathon results, coding competition rankings, technical certifications, and notable project accomplishments.
+
+5. Interests — Should we remove this section?
+My recommendation is yes, remove the Interests section for now.
+
+Your current interests are:
+
+AI & ML datasets
+
+Mathematical puzzles and chess
+
+Web development and UI design
+
+These are not bad interests, but they do not add as much hiring value as technical projects, experience, or skills.
+
+Instead, we can use the space for:
+
+More relevant technical projects.
+
+Technologies and frameworks.
+
+Internship or practical experience.
+
+Technical achievements.
+
+You can always bring back a small Interests section later if you have sufficient space.
+
+My recommended resume structure
+For your current career stage, I would organize the resume as follows:
+
+Order
+
+Section
+
+Action
+
+1
+
+Header
+
+Keep unchanged
+
+2
+
+Professional Summary
+
+Replace Career Objective
+
+3
+
+Education
+
+Add both programmes correctly
+
+4
+
+Technical Skills
+
+Update with your current stack
+
+5
+
+Projects
+
+Update and prioritize stronger projects
+
+6
+
+Experience
+
+Add internships or relevant work
+
+7
+
+Achievements
+
+Retain relevant achievements
+
+I would also aim for a clean, one-page resume, provided we can fit the important information without making it cramped.
+
+One important thing before we proceed
+I want this resume to represent your current technical capabilities, not just what you knew when the original resume was created.
+
+We should next update your Technical Skills and Projects, because those sections will have the biggest impact on your applications.
+
+We'll preserve your header and the decisions we've made above while updating the remaining sections. 😊
+
+Okay, the professional summary idea is good but we will not implement it right now as I'm going to about all the increment I've done in my technical skills and projects. Then after at the end we will conclude with the professional summary changes.
+As for the education, I agree to your idea. And for the achievements, agree. But I think the achievements are like very low and not something to be amused of. Should I remove all the achievements? As these are like very low key, low achievements, not a highly respectable achievement. Should I really keep those achievements? or not And agree to remove the interests section.
+Also for another space other sections use it in place of interest. They will add technical projects, technologies and frameworks should be in technical skills, nah. what do you say? And for internship or practical experience till now I don't have any. And for technical achievements I would say none.
+Should I also add my CGPA? As for my skiller, my CGPA is currently in mid of second year. My CGPA is 8.6. And in Bits Pilani my CGPA is 8.7.
+
+Implement all these changes and make a new PDF file of my resume
+PDF created successfully
+Your updated resume
+Priyanshu_Ranjan_Kumar_Resume.pdf
+
+A4 · 1 page · PDF
+Changes implemented
+Section
+
+Update
+
+Header
+
+Kept unchanged
+
+Career Objective
+
+Removed; summary deferred
+
+Education
+
+Added both programmes
+
+Scaler CGPA
+
+8.6
+
+BITS Pilani CGPA
+
+8.7
+
+Achievements
+
+Removed entirely
+
+Interests
+
+Removed entirely
+
+Technical Skills
+
+Existing details retained
+
+Projects
+
+Existing four projects retained
+
+Experience
+
+Not added
+
+One important detail: SST is listed as a residential undergraduate programme, not as a second degree-awarding institution. Your B.Sc. degree is listed under BITS Pilani, which independently awards it. 
+
+Scaler
++1
+
+What we'll do next
+This is our intermediate resume version. Once you share your updated technical skills, frameworks, technologies and projects, we'll strengthen those sections and finally write a Professional Summary that accurately reflects your current capabilities.
+
+I recommend keeping this version as your working baseline. 🚀
+
+
+
+
+
+
+
+========================================================================================================
+
+
+
+
+
+Done. Wired into your resume folder.
+
+  What I did
+  - Cloned + inspected the repo: 22 SKILL.md files, pure markdown, no scripts. Safe.
+  - Installed project-level to resume/.claude/skills/ — scoped to this folder only, so your global Claude config stays clean.
+  - Validated all 22 frontmatter blocks — every one OK.
+
+  Installed skills
+  resume-ats-optimizer · resume-bullet-writer · resume-quantifier · resume-formatter · resume-section-builder · job-description-analyzer ·
+  resume-tailor · resume-version-manager · offer-comparison-analyzer · cover-letter-generator · linkedin-profile-optimizer ·
+  portfolio-case-study-writer · reference-list-builder · interview-prep-generator · salary-negotiation-prep · tech-resume-optimizer ·
+  executive-resume-writer · academic-cv-builder · creative-portfolio-resume · career-changer-translator· application-form-filler ·
+  cold-email-writer
+
+  To activate: restart Claude in this folder (or /clear), then the skills auto-fire on matching triggers — "optimize my resume", "fix these
+  bullets", "tailor to this job", etc.
+
+  One thing you should know: your resume is a PDF. Skills work on text, so step one is getting it into markdown. You already have my tech projects
+  and some experiences full details.md — that's a strong substrate.
+
+  Want me to extract the PDF now and run tech-resume-optimizer + resume-ats-optimizer on it into a rebuilt resume.md? That's the natural next move
+  — the skills are loaded, the raw material's on the desk.
+
+
+
+
+
+
+
+
+
+
+
+========================================================================================================
+
+firstly read the resume/chatgpt.txt , so you understand the backstory. then read and analyze my tech projects and some experiences full         
+  details.md this file and extract the PDF now and run tech-resume-optimizer + resume-ats-optimizer on it into a rebuilt resume.md. 
+
+
+**`resume.md` written.** Here's the full optimization report per both skills:
+
+---
+
+## TECH RESUME OPTIMIZATION
+
+### The core problem with your old resume
+It was a **beginner resume wearing a 2024 wardrobe**: Python "Fundamentals," Spotify Clone as the lead project, "Computer Literacy" and "Soft Skills" sections eating prime space. Meanwhile your actual record contains 870+ passing tests, an N+1 fix with before/after latency numbers, and a live production site. The old resume buried its best evidence completely.
+
+### What changed — before/after
+
+| Area                | Old                                          | New                                                                                                           |
+| ------------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Headline**        | "Aspiring Software Engineer & AI Enthusiast" | "Software Engineer — Full-Stack, Backend & AI Applications"                                                   |
+| **Summary**         | Scaler-AI-Labs data-annotation objective     | Role-targeted summary naming FastAPI, PostgreSQL, LLM architecture, 870+ tests                                |
+| **Skills**          | 5 languages, 2 lines, soft-skills filler     | 8 categories: Languages / Frontend / Backend / Databases / AI & Automation / Testing / Cloud & DevOps / Tools |
+| **Lead project**    | Spotify Clone                                | BOQ V2 — with the 6.07s→0.29s fix as its own bullet                                                           |
+| **Portfolio depth** | 4 tutorial-grade projects                    | 6 major + 3 minor, ranked by verified engineering depth                                                       |
+| **Live proof**      | none                                         | bitfeed.in linked in header                                                                                   |
+
+### Bullet rewrites — formula applied (Action + Technical What + Scale + Tech)
+- ❌ "Developed a responsive music streaming UI using HTML, CSS, and JavaScript"
+- ✅ "Reduced BOQ recomputation latency from **6.07s to 0.29s** by eliminating an N+1 query pattern; processed 50k-entity DXF files in ~1s"
+
+- ❌ "Designed a password generator with selectable character types"
+- ✅ "Tracked engineering honestly via ticket status docs — **61 done, 36 implemented awaiting verification**"
+
+The numbers are your strongest differentiator at this career stage — nearly every intern resume says "built," almost none says "measured."
+
+### Honesty guardrails baked in (protects you in interviews)
+- Skriller described as *in development* — the 61/36 ticket split stays, since it's genuinely an impressive engineering-honesty narrative, not a weakness.
+- ML Term 5/6 syllabus (unchecked boxes) → listed only as "RAG (learning)." Not claimed as skill.
+- AI Social Post Generator limited to *implemented* Milestone-M07 scope; no end-to-end publishing claims.
+- KinKeep called out without the unverified "encrypted vault" claim.
+- Gezu bot and the estimator-bot catalogue **omitted** — ChatGPT itself couldn't verify your authorship.
+
+---
+
+## ATS COMPATIBILITY REPORT
+
+### Overall Score: 88/100
+
+| Check                                                | Result                                                                                |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Single-column, no tables/graphics                    | ✅                                                                                    |
+| Standard headers (Summary/Skills/Projects/Education) | ✅                                                                                    |
+| Contact in body, not header/footer                   | ✅                                                                                    |
+| Standard bullets (•, -)                              | ✅                                                                                    |
+| Text-based, parseable                                | ✅                                                                                    |
+| Consistent date format                               | ✅                                                                                    |
+| File naming (when exported)                          | ⚠️ use `Priyanshu_Ranjan_Kumar_Resume.pdf`                                            |
+| Job-specific keyword match                           | ⚠️ 88% is generic-target; **per-job tailoring via `resume-tailor` pushes it to 90%+** |
+
+### Formatting notes for the PDF export
+- Keep it to a single column, Calibri/Arial 10–12pt body, 14–16pt headers.
+- The `---` dividers and bold `**` are markdown conveniences — strip them when converting to PDF.
+- This version is currently ~1.5 pages of content. For a strict one-pager, the cut order is: Aether → KinKeep → SIH bullet → Class X line. Don't cut BOQ V2 bullets.
+
+### Keyword gaps to address per target role (add only if the JD asks)
+- **Backend roles:** add "Uvicorn," "microservices," "system design"
+- **AI roles:** add "RAG," "embeddings," "pgvector," "eval harness" — you have documented exposure
+- **Frontend roles:** add "Redux," "accessibility (a11y)," "component libraries"
+
+---
+
+## NEXT MOVES
+
+1. **PDF it** — I can render `resume.md` to a clean one-column PDF right now if you want.
+2. **Tailor per application** — paste any job description and I'll run `resume-tailor` + `job-description-analyzer` to produce a matched version with a real match score.
+3. **Version management** — once we have 2–3 tailored variants, `resume-version-manager` sets up a master + variants structure so nothing drifts.
+
+Which first?
